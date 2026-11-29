@@ -104,3 +104,14 @@ curl -s https://saascity.io/api/mcp \
 ## License
 
 MIT for this bridge. The directory data is served by saascity.io and is not part of this repository.
+
+## Open Research & Official Links
+
+- **Handbook (Leanpub):** [Bootstrapped SaaS Launch & Technical SEO Handbook](https://leanpub.com/thebootstrappedsaaslaunchtechnicalseohandbooksaas-launch-readiness-handbook)
+- **Open Dataset (Elsevier Mendeley Data):** [Empirical Survival and Mortality Rates of Bootstrapped Indie SaaS Products (2026)](https://data.mendeley.com/datasets/dhpfwcfyys/1) (DOI `10.17632/dhpfwcfyys.1`)
+- **Slides (Speaker Deck):** [Bootstrapped SaaS Technical SEO & Launch Architecture (2026)](https://speakerdeck.com/nyyhao/saascity-technical-seo-launch-architecture-2026)
+- **Research Note (Telegraph):** [2026 Survival & Crawlability Telemetry Note](https://telegra.ph/Bootstrapped-SaaS-Technical-SEO--Survival-Telemetry-2026-Research-Note-11-29)
+- **Release Mirror (Launchpad):** [SaaSCity Launch CLI & MCP v1.0.0](https://launchpad.net/saascity-mcp/+milestone/1.0.0)
+- **Curated Engineering Toolkit (Papaly):** https://papaly.com/saascity
+- **Builder Office Hours (Luma):** https://luma.com/saascity
+- **Verified Brand Cards & Community:** [Link.me](https://link.me/saascity) · [Bio.site](https://bio.site/saascity) · [Coindrop](https://coindrop.to/saascity) · [Noti.st](https://noti.st/saascity) · [Holopin](https://www.holopin.io/@nyyhao) · [Codewars](https://www.codewars.com/users/saascity) · [Hypothesis](https://hypothes.is/users/saascity_io)
