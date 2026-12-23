@@ -2,6 +2,8 @@
 
 [![nyyhao/saascity-mcp MCP server](https://glama.ai/mcp/servers/nyyhao/saascity-mcp/badges/score.svg)](https://glama.ai/mcp/servers/nyyhao/saascity-mcp)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-nyyhao-saascity-mcp-a5359209/badge.svg)](https://www.tensorblock.co/mcp/servers/github-nyyhao-saascity-mcp-a5359209)
+
 An MCP server for launching a product. Your AI agent can audit your homepage before launch, pick launch directories out of 1,600+ with Ahrefs DR, link type and price, and list the product on [SaaSCity](https://saascity.io).
 
 - **Remote, keyless:** `https://saascity.io/api/mcp` (Streamable HTTP). No account, no API key.
